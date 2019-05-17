@@ -1,13 +1,15 @@
-# Weekly Report for Remote Internship (1st Week)
+# Weekly Report for Remote Internship - Week 1
 **Student Name:** Datthathreya Siddharth
 
-**Week of Internship:** 1st week i.e 12th of May to 17th of May
+**Mentor Name:** Mr.Paryul Jain, Mr. Pavan
+
+**Week of Internship:** 1st week 
 
 **Activities:** I had been learning about the web developing languages and practicing it.
 
 **Issues/Challenges:** I didn't have enough skills in web development advanced level. It took some time for me to learn  HTML, CSS and JavaScript.
 
-**Target Achieved:** Completed learning about the JavaScript,HTML and CSS and started to type the code in Java and then later convert it to JavaScript.And also I have the idea to process this experiment in smooth fashion.
+**Target Achieved:** Completed learning about the JavaScript,HTML and CSS and started to type the code in Java and then later convert it to JavaScript.And also I have the idea to process this experiment in smooth fashion.My equivalent effort is 23 hours. 
 
 **Technical Learning:** Graphical User Interface Java in Eclipse(Swings and graphics) , JavaScript and some advanced level of python i.e Matplotplib, Numpy and Scipy.
 
