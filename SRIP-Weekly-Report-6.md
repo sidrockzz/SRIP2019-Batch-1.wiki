@@ -1,4 +1,4 @@
-# Weekly Report for Remote Internship - Week 5
+# Weekly Report for Remote Internship - Week 6
 **Student Name:** Datthathreya Siddharth
 
 **Mentor Name:**  Mr. Niranjan, Mr.Ayush.
